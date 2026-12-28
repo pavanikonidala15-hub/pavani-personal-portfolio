@@ -1,28 +1,36 @@
-# Pavani K R — Personal Portfolio
+# Pavani K R - Personal Portfolio
 
-A responsive, single-page portfolio website built with HTML, CSS and a small amount of JavaScript.
+## About Me
+I am a B.Tech student specializing in Artificial Intelligence and Machine Learning.
 
-## Files
-- `index.html` — page structure and portfolio content
-- `style.css` — layout, colors, typography and responsive styling
-- `script.js` — mobile navigation and footer year
-- `images/profile.jpg` — profile photo
+I am interested in programming, technology, problem-solving and developing practical projects.
 
-## Run locally
-Open `index.html` in a browser.
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
 
-## Publish with GitHub Pages
-1. Create a new public repository on GitHub (for example, `pavani-portfolio`).
-2. Upload the contents of this folder. Keep `index.html` in the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch **main** and folder **/(root)**, then save.
-6. Wait for GitHub Pages to publish and open the URL shown in Settings → Pages.
+## Portfolio Features
+- Responsive design
+- Mobile hamburger navigation
+- Dynamic project cards
+- JavaScript project filtering
+- Skills and education sections
+- LinkedIn and GitHub links
 
-## Personalize before publishing
-- Confirm the education details and add your current year / expected graduation year.
-- Edit the skills to match your actual experience.
-- Replace the sample project cards and GitHub links with your completed projects and repositories.
-- Add an email address if you want visitors to contact you directly.
+## Project Structure
+- index.html
+- style.css
+- script.js
+- profile.jpg
 
-The LinkedIn profile URL was supplied by the portfolio owner. LinkedIn profile details could not be independently read, so editable sample project descriptions and skill groupings are clearly intended for review before publishing.
+## How to Run
+1. Download or clone the repository.
+2. Open the project folder in VS Code.
+3. Open index.html using Live Server.
+
+## Author
+Pavani K R
+
+LinkedIn:
+https://www.linkedin.com/in/pavani-k-r-36b92a339/
